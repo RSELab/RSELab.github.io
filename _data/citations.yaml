@@ -1,179 +1,5 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.15607/rss.2024.xx.133
-  title: 'THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation'
-  authors:
-  - Wilbert Pumacay
-  - Ishika Singh
-  - Jiafei Duan
-  - Ranjay Krishna
-  - Jesse Thomason
-  - Dieter Fox
-  publisher: 'Robotics: Science and Systems XX'
-  date: '2024-07-15'
-  link: https://doi.org/g8753r
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.15607/rss.2024.xx.124
-  title: 'URDFormer: A Pipeline for Constructing Articulated Simulation Environments
-    from Real-World Images'
-  authors:
-  - Qiuyu Chen
-  - Aaron Walsman
-  - Marius Memmel
-  - Kaichun Mo
-  - Alex Fang
-  - Dieter Fox
-  - Abhishek Gupta
-  publisher: 'Robotics: Science and Systems XX'
-  date: '2024-07-15'
-  link: https://doi.org/g8754w
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1109/LRA.2025.3542323
-  title: 'Aim My Robot: Precision Local Navigation to Any Object'
-  authors:
-  - Xiangyun Meng
-  - Xuning Yang
-  - Sanghun Jung
-  - Fabio Ramos
-  - Sri Sadhan Jujjavarapu
-  - Sanjoy Paul
-  - Dieter Fox
-  publisher: IEEE Robotics and Automation Letters
-  date: '2025-04-01'
-  link: https://doi.org/g858zn
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1145/3654777.3676413
-  title: 'EVE: Enabling Anyone to Train Robots using Augmented Reality'
-  authors:
-  - Jun Wang
-  - Chun-Cheng Chang
-  - Jiafei Duan
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: Proceedings of the 37th Annual ACM Symposium on User Interface Software
-    and Technology
-  date: '2024-10-11'
-  link: https://doi.org/g8756w
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1109/icra57385.2026.11696546
-  title: 'MolmoAct: Action Reasoning Models that can Reason in Space'
-  authors:
-  - Jason Lee
-  - Jiafei Duan
-  - Haoquan Fang
-  - Yuquan Deng
-  - Shuo Liu
-  - Boyang Li
-  - Bohan Fang
-  - Jieyu Zhang
-  - Yi Ru Wang
-  - Sangho Lee
-  - Winson Han
-  - Wilbert Pumacay
-  - Angelica Wu
-  - Rose Hendrix
-  - Karen Farley
-  - Eli Vanderbilt
-  - Ali Farhadi
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2026-06-01'
-  link: https://doi.org/hcm58f
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.1109/icra57385.2026.11695972
-  title: 'GRAPE: Generalizing Robot Policy via Preference Alignment'
-  authors:
-  - Zijian Zhang
-  - Kaiyuan Zheng
-  - Zhaorun Chen
-  - Joel Jang
-  - Yi Li
-  - Siwei Han
-  - Chaoqi Wang
-  - Mingyu Ding
-  - Dieter Fox
-  - Huaxiu Yao
-  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2026-06-01'
-  link: https://doi.org/hcm58g
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.1109/icra55743.2025.11128527
-  title: 'TWIN: Two-handed Intelligent Benchmark for Bimanual Manipulation'
-  authors:
-  - Markus Grotz
-  - Mohit Shridhar
-  - Yu-Wei Chao
-  - Tamim Asfour
-  - Dieter Fox
-  publisher: 2025 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2025-05-19'
-  link: https://doi.org/hcd7hr
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.1109/icra57385.2026.11696426
-  title: 'GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator
-    Training'
-  authors:
-  - Adithyavairavan Murali
-  - Balakumar Sundaralingam
-  - Yu-Wei Chao
-  - Wentao Yuan
-  - Jun Yamada
-  - Mark Carlson
-  - Fabio Ramos
-  - Stan Birchfield
-  - Dieter Fox
-  - Clemens Eppner
-  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2026-06-01'
-  link: https://doi.org/hcm58h
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.1109/iros60139.2025.11245882
-  title: 'OptiGrasp: Optimized Grasp Pose Detection Using RGB Images for Warehouse
-    Picking Robots'
-  authors:
-  - Soofiyan Atar
-  - Yi Li
-  - Markus Grotz
-  - Michael Wolf
-  - Dieter Fox
-  - Joshua Smith
-  publisher: 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems
-    (IROS)
-  date: '2025-10-19'
-  link: https://doi.org/hcd7v6
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1109/icra57385.2026.11697082
-  title: 'Robo Eval: Where Robotic Manipulation Meets Structured and Scalable Evaluation'
-  authors:
-  - Yi Ru Wang
-  - Carter Ung
-  - Christopher Tan
-  - Grant Tannert
-  - Jiafei Duan
-  - Josephine Li
-  - Anh Le
-  - Rishabh Oswal
-  - Markus Grotz
-  - Wilbert Pumacay
-  - Yuquan Deng
-  - Ranjay Krishna
-  - Dieter Fox
-  - Siddhartha Srinivasa
-  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2026-06-01'
-  link: https://doi.org/hcm58d
-  plugin: openalex.py
-  file: openalex.yaml
 - id: doi:10.48550/arxiv.2503.14734
   title: 'GR00T N1: An Open Foundation Model for Generalist Humanoid Robots'
   authors:
@@ -223,72 +49,6 @@
   link: https://doi.org/hcd7v5
   plugin: openalex.py
   file: openalex.yaml
-- id: doi:10.48550/arXiv.2406.10721
-  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
-    Robotics'
-  authors:
-  - Wentao Yuan
-  - Jiafei Duan
-  - Valts Blukis
-  - Wilbert Pumacay
-  - Ranjay Krishna
-  - Adithyavairavan Murali
-  - Arsalan Mousavian
-  - Dieter Fox
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qt3
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.48550/arXiv.2406.18915
-  title: 'Manipulate-Anything: Automating Real-World Robots using Vision-Language
-    Models'
-  authors:
-  - Jiafei Duan
-  - Wentao Yuan
-  - Wilbert Pumacay
-  - Yi Ru Wang
-  - Kiana Ehsani
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qtz
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.48550/arXiv.2410.00371
-  title: 'AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in
-    Robotic Manipulation'
-  authors:
-  - Jiafei Duan
-  - Wilbert Pumacay
-  - Nishanth Kumar
-  - Yi Ru Wang
-  - Shulin Tian
-  - Wentao Yuan
-  - Ranjay Krishna
-  - Dieter Fox
-  - Ajay Mandlekar
-  - Yijie Guo
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qtp
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.48550/arXiv.2404.12308
-  title: 'ASID: Active Exploration for System Identification in Robotic Manipulation'
-  authors:
-  - Marius Memmel
-  - Andrew Wagenmaker
-  - Chuning Zhu
-  - Patrick Yin
-  - Dieter Fox
-  - Abhishek Gupta
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88q6r
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/arXiv.2410.11758
   title: Latent Action Pretraining from Videos
   authors:
@@ -313,39 +73,23 @@
   link: https://doi.org/g88qtk
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2502.05485
-  title: 'HAMSTER: Hierarchical Action Models For Open-World Robot Manipulation'
+- id: doi:10.48550/arXiv.2406.10721
+  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
+    Robotics'
   authors:
-  - Yi Li
-  - Yuquan Deng
-  - Jesse Zhang
-  - Joel Jang
-  - Marius Memmel
-  - Raymond Yu
-  - Caelan Reed Garrett
-  - Fabio Ramos
+  - Wentao Yuan
+  - Jiafei Duan
+  - Valts Blukis
+  - Wilbert Pumacay
+  - Ranjay Krishna
+  - Adithyavairavan Murali
+  - Arsalan Mousavian
   - Dieter Fox
-  - Anqi Li
-  - Abhishek Gupta
-  - Ankit Goyal
   publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/g86b5v
+  date: '2024-01-01'
+  link: https://doi.org/g88qt3
   plugin: sources.py
   file: sources.yaml
-  description: This work proposes a hierarchical vision-language-action (VLA) model
-    that improves robot generalization by using off-domain data (like videos or simulations).
-    Instead of predicting actions directly, a high-level model generates a 2D path,
-    which guides a low-level controller. This approach leads to better transfer across
-    domains and improves real-robot performance by 20% on average.
-  image: images/HAMSTER_Thumbnail.png
-  buttons:
-  - type: website
-    text: Project Page
-    link: https://hamster-robot.github.io/#
-  tags:
-  - behaviour cloning
-  - vision language action
 - id: doi:10.48550/arxiv.2505.12705
   title: 'DreamGen: Unlocking Generalization in Robot Learning through Video World
     Models'
@@ -383,236 +127,115 @@
   link: https://doi.org/hcd7v8
   plugin: openalex.py
   file: openalex.yaml
-- id: doi:10.48550/arXiv.2407.00278
-  title: 'PerAct2: Benchmarking and Learning for Robotic Bimanual Manipulation Tasks'
+- id: doi:10.1109/icra57385.2026.11696546
+  title: 'MolmoAct: Action Reasoning Models that can Reason in Space'
   authors:
-  - Markus Grotz
-  - Mohit Shridhar
-  - Tamim Asfour
-  - Dieter Fox
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qf6
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1007/978-3-031-73024-5_16
-  title: "Learning to\_Build by\_Building Your Own Instructions"
-  authors:
-  - Aaron Walsman
-  - Muru Zhang
-  - Adam Fishman
+  - Jason Lee
+  - Jiafei Duan
+  - Haoquan Fang
+  - Yuquan Deng
+  - Shuo Liu
+  - Boyang Li
+  - Bohan Fang
+  - Jieyu Zhang
+  - Yi Ru Wang
+  - Sangho Lee
+  - Winson Han
+  - Wilbert Pumacay
+  - Angelica Wu
+  - Rose Hendrix
+  - Karen Farley
+  - Eli Vanderbilt
   - Ali Farhadi
   - Dieter Fox
-  publisher: Lecture Notes in Computer Science
-  date: '2024-11-24'
-  link: https://doi.org/g87577
+  - Ranjay Krishna
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcm58f
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.15607/rss.2024.xx.133
+  title: 'THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation'
+  authors:
+  - Wilbert Pumacay
+  - Ishika Singh
+  - Jiafei Duan
+  - Ranjay Krishna
+  - Jesse Thomason
+  - Dieter Fox
+  publisher: 'Robotics: Science and Systems XX'
+  date: '2024-07-15'
+  link: https://doi.org/g8753r
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2501.18564
-  title: 'SAM2Act: Integrating Visual Foundation Model with A Memory Architecture
-    for Robotic Manipulation'
+- id: doi:10.48550/arXiv.2410.00371
+  title: 'AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in
+    Robotic Manipulation'
   authors:
-  - Haoquan Fang
-  - Markus Grotz
-  - Wilbert Pumacay
-  - Yi Ru Wang
-  - Dieter Fox
-  - Ranjay Krishna
   - Jiafei Duan
+  - Wilbert Pumacay
+  - Nishanth Kumar
+  - Yi Ru Wang
+  - Shulin Tian
+  - Wentao Yuan
+  - Ranjay Krishna
+  - Dieter Fox
+  - Ajay Mandlekar
+  - Yijie Guo
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qtp
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2502.05485
+  title: 'HAMSTER: Hierarchical Action Models For Open-World Robot Manipulation'
+  authors:
+  - Yi Li
+  - Yuquan Deng
+  - Jesse Zhang
+  - Joel Jang
+  - Marius Memmel
+  - Raymond Yu
+  - Caelan Reed Garrett
+  - Fabio Ramos
+  - Dieter Fox
+  - Anqi Li
+  - Abhishek Gupta
+  - Ankit Goyal
   publisher: arXiv
   date: '2025-01-01'
-  link: https://doi.org/g88mbq
+  link: https://doi.org/g86b5v
   plugin: sources.py
   file: sources.yaml
-  image: images/Sam2Act_Thumbnail.png
+  description: This work proposes a hierarchical vision-language-action (VLA) model
+    that improves robot generalization by using off-domain data (like videos or simulations).
+    Instead of predicting actions directly, a high-level model generates a 2D path,
+    which guides a low-level controller. This approach leads to better transfer across
+    domains and improves real-robot performance by 20% on average.
+  image: images/HAMSTER_Thumbnail.png
   buttons:
   - type: website
     text: Project Page
-    link: https://sam2act.github.io/
-- id: doi:10.48550/arxiv.2510.01642
-  title: 'FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action
-    Models'
+    link: https://hamster-robot.github.io/#
+  tags:
+  - behaviour cloning
+  - vision language action
+- id: doi:10.15607/rss.2024.xx.124
+  title: 'URDFormer: A Pipeline for Constructing Articulated Simulation Environments
+    from Real-World Images'
   authors:
-  - Zijun Lin
-  - Jiafei Duan
-  - Haoquan Fang
-  - Dieter Fox
-  - Ranjay Krishna
-  - Cheston Tan
-  - Bihan Wen
-  publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/hcd7ht
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.1109/icra57385.2026.11697556
-  title: 'PEEK: Guiding and Minimal Image Representations for Zero-Shot Generalization
-    of Robot Manipulation Policies'
-  authors:
-  - Jesse Zhang
+  - Qiuyu Chen
+  - Aaron Walsman
   - Marius Memmel
-  - Kevin Kim
+  - Kaichun Mo
+  - Alex Fang
   - Dieter Fox
-  - Jesse Thomason
-  - Fabio Ramos
-  - "Erdem B\u0131y\u0131k"
   - Abhishek Gupta
-  - Anqi Li
-  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
-  date: '2026-06-01'
-  link: https://doi.org/hcm58j
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2509.01819
-  title: 'ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training'
-  authors:
-  - Ge Yan
-  - Jiyue Zhu
-  - Yuquan Deng
-  - Shiqi Yang
-  - Ri-Zhao Qiu
-  - Xuxin Cheng
-  - Marius Memmel
-  - Ranjay Krishna
-  - Ankit Goyal
-  - Xiaolong Wang
-  - Dieter Fox
-  publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/hcd7h5
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2505.09990
-  title: 'PointArena: Probing Multimodal Grounding Through Language-Guided Pointing'
-  authors:
-  - Long Cheng
-  - Jiafei Duan
-  - Yi Ru Wang
-  - Haoquan Fang
-  - Boyang Li
-  - Yushan Huang
-  - Elvis Wang
-  - Ainaz Eftekhar
-  - Jason Lee
-  - Wentao Yuan
-  - Rose Hendrix
-  - Noah A. Smith
-  - Fei Xia
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/hcd7h7
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2602.07845
-  title: 'Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action
-    Models via Latent Iterative Reasoning'
-  authors:
-  - Yalcin Tur
-  - Jalal Naghiyev
-  - Haoquan Fang
-  - Wei-Chuan Tsai
-  - Jiafei Duan
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcd7wc
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2602.19313
-  title: 'TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics'
-  authors:
-  - Shirui Chen
-  - Cole Harrison
-  - Ying-Chun Lee
-  - Angela Jin Yang
-  - Zhongzheng Ren
-  - Lillian J. Ratliff
-  - Jiafei Duan
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcd7wf
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.15607/rss.2026.xxii.140
-  title: 'Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory
-    Comparisons'
-  authors:
-  - Anthony Liang
-  - Yigit Korkmaz
-  - Jiahui Zhang
-  - Minyoung Hwang
-  - Abrar Anwar
-  - Sidhant Kaushik
-  - Aditya Shah
-  - Alex Huang
-  - Luke Zettlemoyer
-  - Dieter Fox
-  - Yu Xiang
-  - Anqi Li
-  - Andreea Bobu
-  - Abhishek Gupta
-  - Stephen Tu
-  - Erdem Biyik
-  - Jesse Zhang
-  publisher: 'Robotics: Science and Systems XXII'
-  date: '2026-07-13'
-  link: https://doi.org/hcmjkn
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2603.16861
-  title: 'MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation'
-  authors:
-  - Abhay Deshpande
-  - Maya Guru
-  - Rose Hendrix
-  - Snehal Jauhri
-  - Ainaz Eftekhar
-  - Rohun Tripathi
-  - Max Argus
-  - Jordi Salvador
-  - Haoquan Fang
-  - Matthew Wallingford
-  - Wilbert Pumacay
-  - Yejin Kim
-  - Quinn Pfeifer
-  - Ying-Chun Lee
-  - Piper Wolters
-  - Omar Rayyan
-  - Mingtong Zhang
-  - Jiafei Duan
-  - Karen Farley
-  - Winson Han
-  - Eli Vanderbilt
-  - Dieter Fox
-  - Ali Farhadi
-  - Georgia Chalvatzaki
-  - Dhruv Shah
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcd7wh
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arxiv.2604.05226
-  title: 'RoboPlayground: Democratizing Robotic Evaluation through Structured Physical
-    Domains'
-  authors:
-  - Yi Ru Wang
-  - Carter Ung
-  - Evan Gubarev
-  - Christopher Tan
-  - Siddhartha Srinivasa
-  - Dieter Fox
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcd7wk
-  plugin: openalex.py
-  file: openalex.yaml
+  publisher: 'Robotics: Science and Systems XX'
+  date: '2024-07-15'
+  link: https://doi.org/g8754w
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.48550/arxiv.2605.02881
   title: 'MolmoAct2: Action Reasoning Models for Real-world Deployment'
   authors:
@@ -650,6 +273,250 @@
   link: https://doi.org/hcd7wm
   plugin: openalex.py
   file: openalex.yaml
+- id: doi:10.48550/arXiv.2406.18915
+  title: 'Manipulate-Anything: Automating Real-World Robots using Vision-Language
+    Models'
+  authors:
+  - Jiafei Duan
+  - Wentao Yuan
+  - Wilbert Pumacay
+  - Yi Ru Wang
+  - Kiana Ehsani
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qtz
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2501.18564
+  title: 'SAM2Act: Integrating Visual Foundation Model with A Memory Architecture
+    for Robotic Manipulation'
+  authors:
+  - Haoquan Fang
+  - Markus Grotz
+  - Wilbert Pumacay
+  - Yi Ru Wang
+  - Dieter Fox
+  - Ranjay Krishna
+  - Jiafei Duan
+  publisher: arXiv
+  date: '2025-01-01'
+  link: https://doi.org/g88mbq
+  plugin: sources.py
+  file: sources.yaml
+  image: images/Sam2Act_Thumbnail.png
+  buttons:
+  - type: website
+    text: Project Page
+    link: https://sam2act.github.io/
+- id: doi:10.15607/rss.2026.xxii.140
+  title: 'Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory
+    Comparisons'
+  authors:
+  - Anthony Liang
+  - Yigit Korkmaz
+  - Jiahui Zhang
+  - Minyoung Hwang
+  - Abrar Anwar
+  - Sidhant Kaushik
+  - Aditya Shah
+  - Alex Huang
+  - Luke Zettlemoyer
+  - Dieter Fox
+  - Yu Xiang
+  - Anqi Li
+  - Andreea Bobu
+  - Abhishek Gupta
+  - Stephen Tu
+  - Erdem Biyik
+  - Jesse Zhang
+  publisher: 'Robotics: Science and Systems XXII'
+  date: '2026-07-13'
+  link: https://doi.org/hcmjkn
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/icra57385.2026.11695972
+  title: 'GRAPE: Generalizing Robot Policy via Preference Alignment'
+  authors:
+  - Zijian Zhang
+  - Kaiyuan Zheng
+  - Zhaorun Chen
+  - Joel Jang
+  - Yi Li
+  - Siwei Han
+  - Chaoqi Wang
+  - Mingyu Ding
+  - Dieter Fox
+  - Huaxiu Yao
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcm58g
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arXiv.2407.00278
+  title: 'PerAct2: Benchmarking and Learning for Robotic Bimanual Manipulation Tasks'
+  authors:
+  - Markus Grotz
+  - Mohit Shridhar
+  - Tamim Asfour
+  - Dieter Fox
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qf6
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arxiv.2509.01819
+  title: 'ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training'
+  authors:
+  - Ge Yan
+  - Jiyue Zhu
+  - Yuquan Deng
+  - Shiqi Yang
+  - Ri-Zhao Qiu
+  - Xuxin Cheng
+  - Marius Memmel
+  - Ranjay Krishna
+  - Ankit Goyal
+  - Xiaolong Wang
+  - Dieter Fox
+  publisher: arXiv
+  date: '2025-01-01'
+  link: https://doi.org/hcd7h5
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/icra57385.2026.11696426
+  title: 'GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator
+    Training'
+  authors:
+  - Adithyavairavan Murali
+  - Balakumar Sundaralingam
+  - Yu-Wei Chao
+  - Wentao Yuan
+  - Jun Yamada
+  - Mark Carlson
+  - Fabio Ramos
+  - Stan Birchfield
+  - Dieter Fox
+  - Clemens Eppner
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcm58h
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/iros61738.2026.11777518
+  title: 'FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action
+    Models'
+  authors:
+  - Zijun Lin
+  - Jiafei Duan
+  - Haoquan Fang
+  - Dieter Fox
+  - Ranjay Krishna
+  - Cheston Tan
+  - Bihan Wen
+  publisher: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems
+    (IROS)
+  date: '2026-09-01'
+  link: https://doi.org/hct66p
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/icra57385.2026.11697082
+  title: 'Robo Eval: Where Robotic Manipulation Meets Structured and Scalable Evaluation'
+  authors:
+  - Yi Ru Wang
+  - Carter Ung
+  - Christopher Tan
+  - Grant Tannert
+  - Jiafei Duan
+  - Josephine Li
+  - Anh Le
+  - Rishabh Oswal
+  - Markus Grotz
+  - Wilbert Pumacay
+  - Yuquan Deng
+  - Ranjay Krishna
+  - Dieter Fox
+  - Siddhartha Srinivasa
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcm58d
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2602.19313
+  title: 'TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics'
+  authors:
+  - Shirui Chen
+  - Cole Harrison
+  - Ying-Chun Lee
+  - Angela Jin Yang
+  - Zhongzheng Ren
+  - Lillian J. Ratliff
+  - Jiafei Duan
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcd7wf
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2505.09990
+  title: 'PointArena: Probing Multimodal Grounding Through Language-Guided Pointing'
+  authors:
+  - Long Cheng
+  - Jiafei Duan
+  - Yi Ru Wang
+  - Haoquan Fang
+  - Boyang Li
+  - Yushan Huang
+  - Elvis Wang
+  - Ainaz Eftekhar
+  - Jason Lee
+  - Wentao Yuan
+  - Rose Hendrix
+  - Noah A. Smith
+  - Fei Xia
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2025-01-01'
+  link: https://doi.org/hcd7h7
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2603.16861
+  title: 'MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation'
+  authors:
+  - Abhay Deshpande
+  - Maya Guru
+  - Rose Hendrix
+  - Snehal Jauhri
+  - Ainaz Eftekhar
+  - Rohun Tripathi
+  - Max Argus
+  - Jordi Salvador
+  - Haoquan Fang
+  - Matthew Wallingford
+  - Wilbert Pumacay
+  - Yejin Kim
+  - Quinn Pfeifer
+  - Ying-Chun Lee
+  - Piper Wolters
+  - Omar Rayyan
+  - Mingtong Zhang
+  - Jiafei Duan
+  - Karen Farley
+  - Winson Han
+  - Eli Vanderbilt
+  - Dieter Fox
+  - Ali Farhadi
+  - Georgia Chalvatzaki
+  - Dhruv Shah
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcd7wh
+  plugin: openalex.py
+  file: openalex.yaml
 - id: doi:10.48550/arxiv.2608.10860
   title: "Flex-$\u03C0$: A Multi-Stream World-Action Model with Compute Flexibility"
   authors:
@@ -663,6 +530,40 @@
   publisher: arXiv
   date: '2026-01-01'
   link: https://doi.org/hcfvgq
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2602.07845
+  title: 'Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action
+    Models via Latent Iterative Reasoning'
+  authors:
+  - Yalcin Tur
+  - Jalal Naghiyev
+  - Haoquan Fang
+  - Wei-Chuan Tsai
+  - Jiafei Duan
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcd7wc
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/icra57385.2026.11697556
+  title: 'PEEK: Guiding and Minimal Image Representations for Zero-Shot Generalization
+    of Robot Manipulation Policies'
+  authors:
+  - Jesse Zhang
+  - Marius Memmel
+  - Kevin Kim
+  - Dieter Fox
+  - Jesse Thomason
+  - Fabio Ramos
+  - "Erdem B\u0131y\u0131k"
+  - Abhishek Gupta
+  - Anqi Li
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcm58j
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.15607/rss.2026.xxii.091
@@ -699,6 +600,176 @@
   link: https://doi.org/hcmjkp
   plugin: openalex.py
   file: openalex.yaml
+- id: doi:10.48550/arXiv.2404.12308
+  title: 'ASID: Active Exploration for System Identification in Robotic Manipulation'
+  authors:
+  - Marius Memmel
+  - Andrew Wagenmaker
+  - Chuning Zhu
+  - Patrick Yin
+  - Dieter Fox
+  - Abhishek Gupta
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88q6r
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arxiv.2604.05226
+  title: 'RoboPlayground: Democratizing Robotic Evaluation through Structured Physical
+    Domains'
+  authors:
+  - Yi Ru Wang
+  - Carter Ung
+  - Evan Gubarev
+  - Christopher Tan
+  - Siddhartha Srinivasa
+  - Dieter Fox
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcd7wk
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2611.02497
+  title: 'RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild'
+  authors:
+  - Tan Sang Nguyen
+  - Yi Ru Wang
+  - Shailesh Shailesh
+  - Gang Yang
+  - Jiamo Hu
+  - Jianuo Jiang
+  - Haoquan Fang
+  - Zhongzheng Ren
+  - Zhongyi Luo
+  - Ian Chong
+  - Aaron Tung
+  - Santiago Pravisani
+  - Minghui Lin
+  - Yao Mo
+  - Ishneet Singh
+  - Benjamin Tee
+  - Harold Soh
+  - Siddhartha Srinivasa
+  - Dieter Fox
+  - David Hsu
+  - Haoming Song
+  - Maxime Ellerbach
+  - Thomas Wolf
+  - Pepijn Kooijmans
+  - Ruijie He
+  - Michael Cho
+  - Jiafei Duan
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcrv26
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/LRA.2025.3542323
+  title: 'Aim My Robot: Precision Local Navigation to Any Object'
+  authors:
+  - Xiangyun Meng
+  - Xuning Yang
+  - Sanghun Jung
+  - Fabio Ramos
+  - Sri Sadhan Jujjavarapu
+  - Sanjoy Paul
+  - Dieter Fox
+  publisher: IEEE Robotics and Automation Letters
+  date: '2025-04-01'
+  link: https://doi.org/g858zn
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1145/3654777.3676413
+  title: 'EVE: Enabling Anyone to Train Robots using Augmented Reality'
+  authors:
+  - Jun Wang
+  - Chun-Cheng Chang
+  - Jiafei Duan
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: Proceedings of the 37th Annual ACM Symposium on User Interface Software
+    and Technology
+  date: '2024-10-11'
+  link: https://doi.org/g8756w
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/iros60139.2025.11245882
+  title: 'OptiGrasp: Optimized Grasp Pose Detection Using RGB Images for Warehouse
+    Picking Robots'
+  authors:
+  - Soofiyan Atar
+  - Yi Li
+  - Markus Grotz
+  - Michael Wolf
+  - Dieter Fox
+  - Joshua Smith
+  publisher: 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems
+    (IROS)
+  date: '2025-10-19'
+  link: https://doi.org/hcd7v6
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arxiv.2611.03622
+  title: 'D&amp;A: Decoupling Description and Assessment Enables VLMs as Zero-Shot
+    Robotic Reward Models'
+  authors:
+  - Marius Memmel
+  - Shawn Yin
+  - Urvi Rutia
+  - Angad Wadhwa
+  - Eldon Li
+  - Gavin Angeloff
+  - Ankit Goyal
+  - Jesse Zhang
+  - Dieter Fox
+  - Fabio Ramos
+  - Anqi Li
+  - Abhishek Gupta
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcrv27
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1109/icra55743.2025.11128527
+  title: 'TWIN: Two-handed Intelligent Benchmark for Bimanual Manipulation'
+  authors:
+  - Markus Grotz
+  - Mohit Shridhar
+  - Yu-Wei Chao
+  - Tamim Asfour
+  - Dieter Fox
+  publisher: 2025 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2025-05-19'
+  link: https://doi.org/hcd7hr
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.1007/978-3-031-73024-5_16
+  title: "Learning to\_Build by\_Building Your Own Instructions"
+  authors:
+  - Aaron Walsman
+  - Muru Zhang
+  - Adam Fishman
+  - Ali Farhadi
+  - Dieter Fox
+  publisher: Lecture Notes in Computer Science
+  date: '2024-11-24'
+  link: https://doi.org/g87577
+  plugin: sources.py
+  file: sources.yaml
+- title: 'Avoid Everything: Model-Free Collision Avoidance with Expert-Guided Fine-Tuning'
+  authors:
+  - Adam Fishman
+  - Aaron Walsman
+  - Mohak Bhardwaj
+  - Wentao Yuan
+  - Balakumar Sundaralingam
+  - Byron Boots
+  - Dieter Fox
+  publisher: Conference on Robot Learning
+  date: '2025-01-12'
+  link: https://proceedings.mlr.press/v270/fishman25a.html
+  plugin: openalex.py
+  file: openalex.yaml
 - id: doi:10.48550/arxiv.2412.02818
   title: 'RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields'
   authors:
@@ -712,6 +783,69 @@
   publisher: arXiv
   date: '2024-01-01'
   link: https://doi.org/hcd7wp
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2612.04362
+  title: 'EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments'
+  authors:
+  - Chengyang Li
+  - Bai Xu
+  - Chi Su
+  - Anqi Li
+  - Haowen Sun
+  - Kui Wu
+  - Li Lin
+  - Yiming Shi
+  - Jinshan Ren
+  - Fengrui Tian
+  - Chenhao Li
+  - Maximilian Schmitz
+  - Zhiyang Dou
+  - Zhen Wu
+  - Zihan Wang
+  - Shuangyu Xie
+  - Kaiyuan Chen
+  - Yuxin Chen
+  - Thomas Tian
+  - Boris Ivanovic
+  - Yi Ru Wang
+  - Kolento Hou
+  - Yuxuan Kuang
+  - Xiangtong Yao
+  - Yi Xie
+  - Jiahui Lei
+  - Wentao Zhu
+  - Yizhou Wang
+  - Yueqi Duan
+  - Mingsheng Long
+  - Mingyu Ding
+  - Alois Knoll
+  - Jan Peters
+  - Danica Kragic
+  - Aude Billard
+  - Robert Katzschmann
+  - Dhruv Shah
+  - Wojciech Matusik
+  - Marco Pavone
+  - Abhishek Gupta
+  - Dieter Fox
+  - Masayoshi Tomizuka
+  - Ken Goldberg
+  - Jitendra Malik
+  - Zhaoshuo Li
+  - C. Karen Liu
+  - Jiajun Wu
+  - Jianfei Yang
+  - Shuran Song
+  - Linxi "Jim" Fan
+  - Ming-Yu Liu
+  - Pieter Abbeel
+  - Jialong Wu
+  - Fangfu Liu
+  - Jiangran Lyu
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcv7jc
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.48550/arXiv.1703.01656
