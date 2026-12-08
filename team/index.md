@@ -41,7 +41,7 @@ nav:
 
     {% assign faculty = site.members | where: "role", "Faculty" | sort: "lastname" %}
     {% assign postdocs = site.members | where: "role", "Postdoc" | sort: "lastname" %}
-    {% assign students = site.members | where_exp: "item", "item.role != 'Faculty' and item.role != 'Postdoc' and item.role != 'Undergrad' and item.role != 'alumni'" | sort: "lastname" %}
+    {% assign students = site.members | where_exp: "item", "item.role != 'Faculty' and item.role != 'Postdoc' and item.role != 'Undergrad' and item.role != 'alumni' and item.staff != true" | sort: "lastname" %}
     {% assign team = faculty | concat: postdocs | concat: students %}
 
     {% for member in team %}
@@ -57,6 +57,26 @@ nav:
   </div>
 </div>
 
+
+## Staff
+
+<div class="team-grid-wrapper">
+  <div class="team-grid">
+
+    {% comment %} ordered by staff_order in each _members file (director first) {% endcomment %}
+    {% assign staff = site.members | where: "staff", true | sort: "staff_order" %}
+
+    {% for member in staff %}
+      {% include portrait.html
+        name=member.name
+        role=member.role
+        image=member.image
+        links=member.links
+      %}
+    {% endfor %}
+
+  </div>
+</div>
 
 {% assign undergrads = site.members | where: "role", "Undergrad" %}
 {% if undergrads.size > 0 %}
