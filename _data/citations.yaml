@@ -73,23 +73,6 @@
   link: https://doi.org/g88qtk
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2406.10721
-  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
-    Robotics'
-  authors:
-  - Wentao Yuan
-  - Jiafei Duan
-  - Valts Blukis
-  - Wilbert Pumacay
-  - Ranjay Krishna
-  - Adithyavairavan Murali
-  - Arsalan Mousavian
-  - Dieter Fox
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qt3
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/arxiv.2505.12705
   title: 'DreamGen: Unlocking Generalization in Robot Learning through Video World
     Models'
@@ -127,6 +110,23 @@
   link: https://doi.org/hcd7v8
   plugin: openalex.py
   file: openalex.yaml
+- id: doi:10.48550/arXiv.2406.10721
+  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
+    Robotics'
+  authors:
+  - Wentao Yuan
+  - Jiafei Duan
+  - Valts Blukis
+  - Wilbert Pumacay
+  - Ranjay Krishna
+  - Adithyavairavan Murali
+  - Arsalan Mousavian
+  - Dieter Fox
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qt3
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1109/icra57385.2026.11696546
   title: 'MolmoAct: Action Reasoning Models that can Reason in Space'
   authors:
@@ -273,22 +273,6 @@
   link: https://doi.org/hcd7wm
   plugin: openalex.py
   file: openalex.yaml
-- id: doi:10.48550/arXiv.2406.18915
-  title: 'Manipulate-Anything: Automating Real-World Robots using Vision-Language
-    Models'
-  authors:
-  - Jiafei Duan
-  - Wentao Yuan
-  - Wilbert Pumacay
-  - Yi Ru Wang
-  - Kiana Ehsani
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qtz
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/arXiv.2501.18564
   title: 'SAM2Act: Integrating Visual Foundation Model with A Memory Architecture
     for Robotic Manipulation'
@@ -310,6 +294,22 @@
   - type: website
     text: Project Page
     link: https://sam2act.github.io/
+- id: doi:10.48550/arXiv.2406.18915
+  title: 'Manipulate-Anything: Automating Real-World Robots using Vision-Language
+    Models'
+  authors:
+  - Jiafei Duan
+  - Wentao Yuan
+  - Wilbert Pumacay
+  - Yi Ru Wang
+  - Kiana Ehsani
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qtz
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.15607/rss.2026.xxii.140
   title: 'Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory
     Comparisons'
@@ -768,6 +768,22 @@
   publisher: Conference on Robot Learning
   date: '2025-01-12'
   link: https://proceedings.mlr.press/v270/fishman25a.html
+  plugin: openalex.py
+  file: openalex.yaml
+- title: 'RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies'
+  authors:
+  - Yi Ru Wang
+  - Carter Ung
+  - Evan Gubarev
+  - Christopher Tan
+  - Max J. Argus
+  - Florian Shkurti
+  - Homanga Bharadhwaj
+  - Siddhartha S Srinivasa
+  - Dieter Fox
+  publisher: arXiv
+  date: '2026-12-07'
+  link: https://arxiv.org/abs/2612.12064
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.48550/arxiv.2412.02818
