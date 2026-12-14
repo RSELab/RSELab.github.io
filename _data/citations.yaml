@@ -73,6 +73,23 @@
   link: https://doi.org/g88qtk
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.48550/arXiv.2406.10721
+  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
+    Robotics'
+  authors:
+  - Wentao Yuan
+  - Jiafei Duan
+  - Valts Blukis
+  - Wilbert Pumacay
+  - Ranjay Krishna
+  - Adithyavairavan Murali
+  - Arsalan Mousavian
+  - Dieter Fox
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88qt3
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.48550/arxiv.2505.12705
   title: 'DreamGen: Unlocking Generalization in Robot Learning through Video World
     Models'
@@ -110,23 +127,6 @@
   link: https://doi.org/hcd7v8
   plugin: openalex.py
   file: openalex.yaml
-- id: doi:10.48550/arXiv.2406.10721
-  title: 'RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for
-    Robotics'
-  authors:
-  - Wentao Yuan
-  - Jiafei Duan
-  - Valts Blukis
-  - Wilbert Pumacay
-  - Ranjay Krishna
-  - Adithyavairavan Murali
-  - Arsalan Mousavian
-  - Dieter Fox
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88qt3
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.1109/icra57385.2026.11696546
   title: 'MolmoAct: Action Reasoning Models that can Reason in Space'
   authors:
@@ -385,6 +385,20 @@
   link: https://doi.org/hcd7h5
   plugin: openalex.py
   file: openalex.yaml
+- id: doi:10.48550/arXiv.2404.12308
+  title: 'ASID: Active Exploration for System Identification in Robotic Manipulation'
+  authors:
+  - Marius Memmel
+  - Andrew Wagenmaker
+  - Chuning Zhu
+  - Patrick Yin
+  - Dieter Fox
+  - Abhishek Gupta
+  publisher: arXiv
+  date: '2024-01-01'
+  link: https://doi.org/g88q6r
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1109/icra57385.2026.11696426
   title: 'GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator
     Training'
@@ -402,6 +416,40 @@
   publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
   date: '2026-06-01'
   link: https://doi.org/hcm58h
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.15607/rss.2026.xxii.091
+  title: 'MolmoSpaces: Large-Scale Open Ecosystem for Robot Manipulation and Navigation'
+  authors:
+  - Yejin Kim
+  - Wilbert Pumacay
+  - Omar Rayyan
+  - Max Argus
+  - Winson Han
+  - Eli Vanderbilt
+  - Jordi Salvador
+  - Abhay Deshpande
+  - Rose Hendrix
+  - Snehal Jauhri
+  - Shuo Liu
+  - Nur Shafiullah
+  - Maya Guru
+  - Ainaz Eftekhar
+  - Karen Farley
+  - Donovan Clay
+  - Jiafei Duan
+  - Arjun Guru
+  - Piper Wolters
+  - Alvaro Herrasti
+  - Ying-Chun Lee
+  - Georgia Chalvatzaki
+  - Yuchen Cui
+  - Ali Farhadi
+  - Dieter Fox
+  - Ranjay Krishna
+  publisher: 'Robotics: Science and Systems XXII'
+  date: '2026-07-13'
+  link: https://doi.org/hcmjkp
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.1109/iros61738.2026.11777518
@@ -566,54 +614,6 @@
   link: https://doi.org/hcm58j
   plugin: openalex.py
   file: openalex.yaml
-- id: doi:10.15607/rss.2026.xxii.091
-  title: 'MolmoSpaces: Large-Scale Open Ecosystem for Robot Manipulation and Navigation'
-  authors:
-  - Yejin Kim
-  - Wilbert Pumacay
-  - Omar Rayyan
-  - Max Argus
-  - Winson Han
-  - Eli Vanderbilt
-  - Jordi Salvador
-  - Abhay Deshpande
-  - Rose Hendrix
-  - Snehal Jauhri
-  - Shuo Liu
-  - Nur Shafiullah
-  - Maya Guru
-  - Ainaz Eftekhar
-  - Karen Farley
-  - Donovan Clay
-  - Jiafei Duan
-  - Arjun Guru
-  - Piper Wolters
-  - Alvaro Herrasti
-  - Ying-Chun Lee
-  - Georgia Chalvatzaki
-  - Yuchen Cui
-  - Ali Farhadi
-  - Dieter Fox
-  - Ranjay Krishna
-  publisher: 'Robotics: Science and Systems XXII'
-  date: '2026-07-13'
-  link: https://doi.org/hcmjkp
-  plugin: openalex.py
-  file: openalex.yaml
-- id: doi:10.48550/arXiv.2404.12308
-  title: 'ASID: Active Exploration for System Identification in Robotic Manipulation'
-  authors:
-  - Marius Memmel
-  - Andrew Wagenmaker
-  - Chuning Zhu
-  - Patrick Yin
-  - Dieter Fox
-  - Abhishek Gupta
-  publisher: arXiv
-  date: '2024-01-01'
-  link: https://doi.org/g88q6r
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/arxiv.2604.05226
   title: 'RoboPlayground: Democratizing Robotic Evaluation through Structured Physical
     Domains'
@@ -679,6 +679,27 @@
   link: https://doi.org/g858zn
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.48550/arxiv.2611.03622
+  title: 'D&amp;A: Decoupling Description and Assessment Enables VLMs as Zero-Shot
+    Robotic Reward Models'
+  authors:
+  - Marius Memmel
+  - Shawn Yin
+  - Urvi Rutia
+  - Angad Wadhwa
+  - Eldon Li
+  - Gavin Angeloff
+  - Ankit Goyal
+  - Jesse Zhang
+  - Dieter Fox
+  - Fabio Ramos
+  - Anqi Li
+  - Abhishek Gupta
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcrv27
+  plugin: openalex.py
+  file: openalex.yaml
 - id: doi:10.1145/3654777.3676413
   title: 'EVE: Enabling Anyone to Train Robots using Augmented Reality'
   authors:
@@ -709,27 +730,6 @@
   link: https://doi.org/hcd7v6
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arxiv.2611.03622
-  title: 'D&amp;A: Decoupling Description and Assessment Enables VLMs as Zero-Shot
-    Robotic Reward Models'
-  authors:
-  - Marius Memmel
-  - Shawn Yin
-  - Urvi Rutia
-  - Angad Wadhwa
-  - Eldon Li
-  - Gavin Angeloff
-  - Ankit Goyal
-  - Jesse Zhang
-  - Dieter Fox
-  - Fabio Ramos
-  - Anqi Li
-  - Abhishek Gupta
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcrv27
-  plugin: openalex.py
-  file: openalex.yaml
 - id: doi:10.1109/icra55743.2025.11128527
   title: 'TWIN: Two-handed Intelligent Benchmark for Bimanual Manipulation'
   authors:
@@ -770,20 +770,21 @@
   link: https://proceedings.mlr.press/v270/fishman25a.html
   plugin: openalex.py
   file: openalex.yaml
-- title: 'RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies'
+- id: doi:10.48550/arxiv.2612.12064
+  title: 'RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies'
   authors:
   - Yi Ru Wang
   - Carter Ung
   - Evan Gubarev
   - Christopher Tan
-  - Max J. Argus
+  - Max Argus
   - Florian Shkurti
   - Homanga Bharadhwaj
-  - Siddhartha S Srinivasa
+  - Siddhartha Srinivasa
   - Dieter Fox
   publisher: arXiv
-  date: '2026-12-07'
-  link: https://arxiv.org/abs/2612.12064
+  date: '2026-01-01'
+  link: https://doi.org/hcw7vf
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.48550/arxiv.2412.02818
@@ -799,6 +800,24 @@
   publisher: arXiv
   date: '2024-01-01'
   link: https://doi.org/hcd7wp
+  plugin: openalex.py
+  file: openalex.yaml
+- id: doi:10.48550/arxiv.2612.14021
+  title: 'RobotDLSS: Sim-to-Real Rendering from Reference Images'
+  authors:
+  - Xinyu Zhang
+  - "Tobias J\xFClg"
+  - Naman Shah
+  - Max Argus
+  - Jason Lee
+  - Winson Han
+  - Sumeet Batra
+  - Rohun Tripathi
+  - Jiafei Duan
+  - Dieter Fox
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcw7vh
   plugin: openalex.py
   file: openalex.yaml
 - id: doi:10.48550/arxiv.2612.04362
